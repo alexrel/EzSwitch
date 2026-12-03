@@ -3,7 +3,7 @@
 A macOS menu bar app for switching keyboard layouts, correcting text typed in the wrong layout, and replacing words from your own dictionary.
 
 <p align="center">
-  <img src="screenshots/ezSwitch-app.png" alt="EzSwitch menu bar quick controls" width="420">
+  <img src="screenshots/ezSwitch-app.png" alt="EzSwitch menu bar controls with examples of switching layouts and correcting mistyped text" width="800">
 </p>
 
 ## Features
@@ -72,7 +72,7 @@ The configurable **Remember Word** shortcut saves a typed or selected word as a 
 Substitutions are directional: `пше → git` does not also replace `git → пше`. Automatic substitutions apply to all configured pairs; the editor shows the selected pair.
 
 <p align="center">
-  <img src="screenshots/ezSwitch-words.png" alt="Word substitutions and the Remember Word shortcut" width="800">
+  <img src="screenshots/ezSwitch-words.png" alt="Word Substitutions settings with dictionary examples and eight interface languages" width="800">
 </p>
 
 ## Terminals and CLI tools
